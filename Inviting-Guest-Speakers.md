@@ -1,7 +1,8 @@
-4. Guest Speaker
-a. Bio
-5. Topic
-a. Abstract
+After you invite a guest speaker to the department, you should follow up to obtain:
+1. Their bio blurb
+2. Their talk abstract
 6. Resources that they’ll need
-a. Parking ­ available at Main Office for Lot 31
-b. Remote Control for projector ­ available at CSCF
+
+If the guest is driving, ask the Main Office for a pass to Lot 31.
+
+If the guest will be presenting slides, make sure you get the remote control for the projector from CSCF.
