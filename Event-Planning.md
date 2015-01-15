@@ -20,18 +20,15 @@ Step 3: Put your event on the appropriate calendars
 ===================================================
 If your event occurs inside the Computer Science building, the front office will add it to the calendar when you reserve your room. If the event occurs off campus, you will need to notify the front office. Always add CS Women events to the CS Women calendar.
 
+Step 4: Notify the community of the event
+=========================================
+Email the event audience one week and one day in advance. Also send out an email approximately 30minutes before the event starts.
+
+Step 5: Cover your bases during the event
+=========================================
+Taking attendance is good practice. It helps us determine which events are popular and informs how we allocate resources. We also need to take attendance for any event that is sponsored by our corporate partners.
+
+If there is a speaker, be sure to introduce them. If there is a corporate sponsor for food and/or resources, announce this at the start and end of the event.
+
 Check out these instructions for specific types of events:
-* Events involving a guest speaker
-7. Food
-a. Around 20 people (default ­ 4 large pizzas, 2 meat, 2 vegetarian)
-b. Should include drinks
-c. Silverware, flatware ­ if not enough, get from main office
-8. Attendance list (goes to Leeanne after)
-9. Event notifications
-a. One week reminder
-b. One day reminder
-c. Same day reminder
-d. Need to say who is sponsoring food
-e. Need to say what type of food available (vegetarian, vegan, gluten free)
-10. Who will introduce speaker ­ need to have bio
-11. Announcements
+* [Events involving a guest speaker](wiki/Inviting-Guest-Speakers)
