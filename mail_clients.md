@@ -23,6 +23,7 @@ Thunderbird is Mozilla's mail client. It has many plugins, including ones for ca
 5) Under `Account Name` call it whatever you like. We'll call this <NAME>
 
 To add the signature:
+
 1) Clone this repository to your local machine. 
 
 2) Open `Tools > Account Settings`.
