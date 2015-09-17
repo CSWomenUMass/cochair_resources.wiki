@@ -1,0 +1,7 @@
+When people request to be added or removed from the cswomen’s mailing list, you can do so by using the [majorcool interface](https://loki.cs.umass.edu/cgi-bin/majorcool/majordomo).
+
+Many of the lists are set up using Majordomo. Majordomo is a program that automates administration of mailing lists via email. It allows users to subscribe and unsubscribe from lists, while allowing list owners to either approve of these operations or merely monitor them. 
+
+For more info on Majordomo (the mailing­list manager software), send email to majordomo@cs.umass.edu with a message body consisting of the word help on a line by itself (Note: if you try to subscribe to a closed list, Majordomo forwards the request to the list manager, who will confirm or deny it). Majordomo will notify you of the results via email. You can use Majorcool to administer the list on­line. 
+
+To add people to the mailing list, follow the url listed above to the majorcool interface. Log in to the interface using ‘women’ and [the password](https://trello.com/c/dbkN4MXs/21-mailing-list-password). Select cswomen­additions with [the password](https://trello.com/c/3Sa4w7N3/22-add-recipient-password). After logging in, you will be taken to a page that has the list of additional emails that will be appended to the cswomen’s mailing list.
